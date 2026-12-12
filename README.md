@@ -1,0 +1,42 @@
+# Download Manager Ultra
+
+A fast, modern multi-threaded download accelerator and video/audio downloader for Windows.
+
+---
+
+## Download & Quick Start
+
+1. Download **`Download Manager.exe`** from the [Releases](../../releases) page.
+2. Place `Download Manager.exe` in any folder of your choice (e.g., `C:\Tools\DownloadManager\`) and double-click it to launch.
+3. No installer is required—settings and download history are saved automatically, and closing the window minimizes the app to the Windows system tray.
+
+> **Video & Audio Downloads (YouTube, etc.):**  
+> On your first video or audio download, the app automatically downloads **`yt-dlp.exe`** and **`ffmpeg.exe` / `ffprobe.exe`** into a `bin/` folder next to `Download Manager.exe` so HD/4K streams (720p, 1080p, 1440p, 4K) and MP3 audio work out of the box.
+
+---
+
+## Key Features
+
+- **Multi-Threaded Acceleration (1–32 Threads):** Splits downloads into parallel HTTP range connections with dynamic work-stealing and on-the-fly thread count adjustment without losing progress.
+- **Real-Time Speed & History Graph:** Click any active download's speed readout to view a live chart with current, average, and peak speeds.
+- **Dynamic Speed Limiter:** Set per-download or global bandwidth limits in real time.
+- **Pause, Resume & Auto-Retry:** Reliable pause/resume support, automatic recovery from network drops, and **Redownload** if a completed file was removed from disk.
+- **Multi-Selection & Bulk Actions:** Select multiple downloads to **Resume Selected**, **Pause Selected**, or **Delete Selected** (with an optional *"Delete also the file on disk"* confirmation).
+- **Video & Audio Downloader:** Supports 4K, 1440p, 1080p, 720p, 360p, and MP3/M4A audio extraction, automatically tagging filenames with the selected resolution (e.g., `__1080p`).
+- **Clipboard Integration:** Auto-detects copied URLs and auto-pastes into **Add New Download**.
+- **Themes & Languages:** **Dark** and **Light** themes, plus **English**, **Français**, and **العربية** (with full RTL support).
+
+---
+
+## Browser Integration (Optional)
+
+Download Manager listens locally on `http://127.0.0.1:41718` for the companion **Download Manager Integration Module** extension (Chrome, Edge, and Firefox), which provides:
+- Automatic browser download interception (with **Pause on this page** / **Pause on all pages** toggles)
+- One-click floating **Download Video** button on web video players
+- Right-click context menu integration
+
+---
+
+## Credits
+
+Developed by **Mr. Ahmed RASNAAMA**.
