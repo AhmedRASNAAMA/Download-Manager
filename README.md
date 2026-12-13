@@ -8,7 +8,7 @@ A fast, modern multi-threaded download accelerator and video/audio downloader fo
 
 1. Download **`Download Manager.exe`** (and **`Install_Video_Audio_Support.bat`** if you plan to download Video/Audio) from this repository.
 2. Place both files in any folder of your choice (e.g., `C:\Tools\DownloadManager\`).
-3. **(Recommended for Video/Audio)** Double-click **`Install_Video_Audio_Support.bat`** before downloading Video/Audio from the internet. It will automatically download and install into `.\bin\`:
+3. **(Recommended for Video/Audio)** Double-click **`Install_Video_Audio_Support.bat`** before downloading Video/Audio from the internet, only at the first time using the software. It will automatically download and install into `.\bin\`:
    - `.\bin\yt-dlp.exe`
    - `.\bin\ffmpeg-download.zip`
    - `.\bin\ffmpeg-extract-tmp` (`ffmpeg.exe` & `ffprobe.exe`)
