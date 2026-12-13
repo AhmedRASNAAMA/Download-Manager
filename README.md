@@ -6,12 +6,15 @@ A fast, modern multi-threaded download accelerator and video/audio downloader fo
 
 ## Download & Quick Start
 
-1. Download **`Download Manager.exe`** from the [Releases](../../releases) page.
-2. Place `Download Manager.exe` in any folder of your choice (e.g., `C:\Tools\DownloadManager\`) and double-click it to launch.
-3. No installer is required—settings and download history are saved automatically, and closing the window minimizes the app to the Windows system tray.
+1. Download **`Download Manager.exe`** (and **`Install_Video_Audio_Support.bat`** if you plan to download Video/Audio) from this repository.
+2. Place both files in any folder of your choice (e.g., `C:\Tools\DownloadManager\`).
+3. **(Recommended for Video/Audio)** Double-click **`Install_Video_Audio_Support.bat`** before downloading Video/Audio from the internet. It will automatically download and install into `.\bin\`:
+   - `.\bin\yt-dlp.exe`
+   - `.\bin\ffmpeg-download.zip`
+   - `.\bin\ffmpeg-extract-tmp` (`ffmpeg.exe` & `ffprobe.exe`)
+4. Double-click **`Download Manager.exe`** to launch. No installer is required—settings and download history are saved automatically, and closing the window minimizes the app to the Windows system tray.
 
-> **Video & Audio Downloads (YouTube, etc.):**  
-> On your first video or audio download, the app automatically downloads **`yt-dlp.exe`** and **`ffmpeg.exe` / `ffprobe.exe`** into a `bin/` folder next to `Download Manager.exe` so HD/4K streams (720p, 1080p, 1440p, 4K) and MP3 audio work out of the box.
+> **Note:** If you skip running `Install_Video_Audio_Support.bat`, `Download Manager.exe` will notify you and automatically download **`yt-dlp.exe`** and **`ffmpeg.exe` / `ffprobe.exe`** into `.\bin\` on your first video or audio download so HD/4K streams (720p, 1080p, 1440p, 4K) and MP3 audio work out of the box.
 
 ---
 
