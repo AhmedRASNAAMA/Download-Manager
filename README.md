@@ -6,13 +6,26 @@ A fast, modern multi-threaded download accelerator and video/audio downloader fo
 
 ## Download & Quick Start
 
+### Option 1: Windows Installer (Recommended)
+
+1. Download **`Download Manager Setup.exe`** from this repository.
+2. Run **`Download Manager Setup.exe`** to install the application (default folder: `C:\Program Files\Download Manager`).
+3. At the end of setup, you will be prompted to download and install **Video/Audio Support** (runs `Install_Video_Audio_Support.bat` to install `yt-dlp.exe` and `ffmpeg.exe` / `ffprobe.exe` into `.\bin\`).
+4. Setup automatically adds **Download Manager** to Windows Startup so it starts with Windows (and minimizes to the system tray when closed).
+
+---
+
+### Option 2: Portable Version (No Installation Required)
+
+If you prefer a portable setup without installing:
+
 1. Download **`Download Manager.exe`** (and **`Install_Video_Audio_Support.bat`** if you plan to download Video/Audio) from this repository.
 2. Place both files in any folder of your choice (e.g., `C:\Tools\DownloadManager\`).
-3. **(Recommended for Video/Audio)** Before downloading video or audio for the first time, double-click Install_Video_Audio_Support.bat. This one-time setup automatically downloads and installs the required files into the .\bin\ folder:
+3. **Recommended for Video/Audio:** Before downloading video or audio for the first time, double-click **`Install_Video_Audio_Support.bat`**. This one-time setup automatically downloads and installs the required files into `.\bin\`:
    - `.\bin\yt-dlp.exe`
    - `.\bin\ffmpeg-download.zip`
    - `.\bin\ffmpeg-extract-tmp` (`ffmpeg.exe` & `ffprobe.exe`)
-4. Double-click **`Download Manager.exe`** to launch. No installer is required—settings and download history are saved automatically, and closing the window minimizes the app to the Windows system tray.
+4. Double-click **`Download Manager.exe`** to launch. Settings and download history are saved automatically, and closing the window minimizes the app to the Windows system tray.
 
 > **Note:** If you skip running `Install_Video_Audio_Support.bat`, `Download Manager.exe` will notify you and automatically download **`yt-dlp.exe`** and **`ffmpeg.exe` / `ffprobe.exe`** into `.\bin\` on your first video or audio download so HD/4K streams (720p, 1080p, 1440p, 4K) and MP3 audio work out of the box.
 
@@ -39,7 +52,7 @@ Download Manager listens locally on `http://127.0.0.1:41718` for the companion *
 - Right-click context menu integration
 
   The extension for Chrome and Edge: https://chromewebstore.google.com/detail/hicnjeckgonmdlmchddehlfjfkcidnie?utm_source=item-share-cb
-  
+
   The Extension for Firefox: .......
 ---
 
