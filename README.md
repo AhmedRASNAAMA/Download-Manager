@@ -38,8 +38,9 @@ Download Manager listens locally on `http://127.0.0.1:41718` for the companion *
 - One-click floating **Download Video** button on web video players
 - Right-click context menu integration
 
-The extension for Chrome and Edge: https://chromewebstore.google.com/detail/hicnjeckgonmdlmchddehlfjfkcidnie?utm_source=item-share-cb
-The Extension for Firefox: .......
+  The extension for Chrome and Edge: https://chromewebstore.google.com/detail/hicnjeckgonmdlmchddehlfjfkcidnie?utm_source=item-share-cb
+  
+  The Extension for Firefox: .......
 ---
 
 ## Credits
