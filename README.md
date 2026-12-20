@@ -53,7 +53,8 @@ Download Manager listens locally on `http://127.0.0.1:41718` for the companion *
 
   The extension for Chrome and Edge: https://chromewebstore.google.com/detail/hicnjeckgonmdlmchddehlfjfkcidnie?utm_source=item-share-cb
 
-  The Extension for Firefox: .......
+  The Extension for Firefox: https://addons.mozilla.org/en-US/firefox/addon/download-manager-integration/
+
 ---
 
 ## Credits
